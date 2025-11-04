@@ -1,18 +1,9 @@
-## Getting Started
+# Console Menu Program
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A simple Java console application that demonstrates method calls, user input handling, and menu-driven program flow. Users can select from various options in the menu, and the program executes the corresponding functionality using separate methods for clarity and modularity.
 
-## Folder Structure
-
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Features
+- Console-based menu interface  
+- Input validation for user selections  
+- Organized method-based structure (`RunMyMethods` and `MyMethods`)  
+- Demonstrates basic Java control flow and function calling
